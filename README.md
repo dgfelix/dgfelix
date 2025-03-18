@@ -1,14 +1,14 @@
 <h1 align="center">👋 Olá, eu sou o Félix</h1>
-<h3 align="center">Desenvolvedor, Analista de Dados e Acadêmico de Engenharia da Computação</h3>
+<h3 align="center">Desenvolvedor, Analista de Dados e Acadêmico de Análise e Desenvolvimento de Sistemas</h3>
 <h5 align="center">Aspirante a cientista de dados</h5>
 
 <img align="center" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/raw/master/code.gif?raw=true" width="500" height="320" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
 
 <h3 align="left">Um pouco sobre mim:</h3>
 
-- 🔭 Experiência e trabalhando no momento com ferramentas de engenharia e análise de dados, sendo algumas delas **SSIS, SSAS, Power Bi, SQL Server**
+- 🔭 Experiência e trabalhando no momento com ferramentas de engenharia e análise de dados, sendo algumas delas **SSAS, Power Bi, SQL Server, Python**
 
-- 🌱 No momento me aperfeiçoando em **Python e métodos de Machine Learning**
+- 🌱 No momento me aperfeiçoando em **Machine Learning e Deep Learning**
 
 - 👯 Eu busco contribui com a ciência de dados e tomadas de decisões inteligentes **com visualizações acertivas**
 
