@@ -1,5 +1,5 @@
 <h1 align="center">👋 Olá, eu sou o Félix</h1>
-<h3 align="center">Cientista de Dados, Desenvolvedor e Analista de Sistemas</h3>
+<h3 align="center">Cientista de Dados, Desenvolvedor, Analista de Sistemas e Consultor</h3>
 <h5 align="center">Aspirante a cientista de dados</h5>
 
 <img align="center" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/raw/master/code.gif?raw=true" width="500" height="320" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
